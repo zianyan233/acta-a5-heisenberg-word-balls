@@ -1,5 +1,7 @@
 # Distortion of Heisenberg word balls
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25445277.svg)](https://doi.org/10.5281/zenodo.25445277)
+
 This note gives a negative answer to Assaf Naor and Robert Young's [Question A.5, Acta Mathematica 229 (2022), p. 195](https://intlpress.com/site/pub/files/_fulltext/journals/acta/2022/0229/0001/ACTA-2022-0229-0001-a002.pdf#page=141). The proposed universal lower bound cannot replace the factor 1/K_q outside the root in Theorem A.4 by 1/K_q inside the root. The manuscript treats real q with 2 ≤ q < ∞. The Lean proof covers the sufficient q=2 counterexample, using finite-dimensional targets and the exact four-generator word metric on dyadic balls.
 
 **What is formalized.** The final declaration is `ActaA5LiteralInfimum.not_paperBanachInfUniversalLower`. It negates the estimate with the literal finite-factor infima, including the original midpoint roots, and arbitrary real Banach targets in the purported lower bound. For every proposed positive constant, the proof constructs a complete finite-dimensional graph target and a dyadic ball with a noncontracting map of distortion at most 6. The general-q proof, exact block K_q constants, and fixed-target results are in the manuscript and are not claimed to be formalized. This does not address the separate Schatten-class question.
