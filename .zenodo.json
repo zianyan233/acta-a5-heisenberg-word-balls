@@ -1,0 +1,29 @@
+{
+  "title": "Distortion of Heisenberg word balls: A negative answer to Naor–Young Question A.5",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "An explicit counterexample to the universal lower bound in Naor and Young’s Question A.5. The manuscript treats finite real q ≥ 2. Lean 4 checks the q = 2 counterexample on the original signed word metric and the finite-factor infima; this suffices to negate the universal claim. This is an independent preprint, not a journal publication or a priority claim. The manuscript is CC BY 4.0, and the code and reproducibility scripts are MIT; see LICENSE-SCOPE.md.",
+  "creators": [
+    {
+      "name": "Wang, Yuanhongde",
+      "orcid": "0009-0002-0915-1481"
+    }
+  ],
+  "license": "other-open",
+  "access_right": "open",
+  "version": "1.0.0",
+  "keywords": [
+    "Heisenberg group",
+    "metric embedding",
+    "uniform convexity",
+    "Lean 4",
+    "formal verification"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.4310/ACTA.2022.v229.n1.a2",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}
