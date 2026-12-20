@@ -1,0 +1,1 @@
+Manuscript: independent preprint. Problem Source: Acta Mathematica 229 (2022), Appendix A, Question A.5. Lean target: counterexample to the universal claim at q=2.

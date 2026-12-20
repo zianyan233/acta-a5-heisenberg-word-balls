@@ -1,0 +1,42 @@
+cff-version: "1.2.0"
+message: "If you use the preprint, its formalization, or the verification scripts, please cite this work."
+type: software
+title: "Distortion of Heisenberg word balls: A negative answer to Naor–Young Question A.5"
+authors:
+  - family-names: "Wang"
+    given-names: "Yuanhongde"
+    orcid: "https://orcid.org/0009-0002-0915-1481"
+version: "1.0.0"
+license: MIT
+keywords:
+  - Heisenberg group
+  - metric embedding
+  - uniform convexity
+  - Lean 4
+  - formal verification
+preferred-citation:
+  type: generic
+  title: "Distortion of Heisenberg word balls: A negative answer to Naor–Young Question A.5"
+  authors:
+    - family-names: "Wang"
+      given-names: "Yuanhongde"
+      orcid: "https://orcid.org/0009-0002-0915-1481"
+  year: 2026
+  license: CC-BY-4.0
+references:
+  - type: article
+    title: "Foliated corona decompositions"
+    authors:
+      - family-names: "Naor"
+        given-names: "Assaf"
+      - family-names: "Young"
+        given-names: "Robert"
+    journal: "Acta Mathematica"
+    volume: 229
+    issue: 1
+    start: 55
+    end: 200
+    year: 2022
+    doi: "10.4310/ACTA.2022.v229.n1.a2"
+    section: "Appendix A, Question A.5, p. 195"
+    url: "https://intlpress.com/site/pub/files/_fulltext/journals/acta/2022/0229/0001/ACTA-2022-0229-0001-a002.pdf#page=141"

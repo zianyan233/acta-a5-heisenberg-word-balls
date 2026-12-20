@@ -1,0 +1,329 @@
+% Private source draft. No publication, compiler result, or priority claim.
+\documentclass[11pt]{article}
+% Explicit portable profile. Do not attempt the default EC/TC fonts instead.
+\IfFileExists{lmodern.sty}{%
+  \usepackage{lmodern}%
+  \typeout{Acta A.5 font profile: Latin Modern (lmodern)}%
+}{%
+  \PackageError{acta-a5}{The portable font profile requires lmodern.sty}%
+    {Use a TeX distribution with Latin Modern installed. No alternate font is selected.}%
+}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\Hlat}{\mathbb H_{\mathbb Z}}
+\newcommand{\dw}{d_{\mathrm W}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\DeclareMathOperator{\dist}{dist}
+
+\title{Distortion of Heisenberg word balls\\[0.4ex]
+  {\large A negative answer to Naor--Young Question A.5}}
+\author{Yuanhongde Wang}
+\date{Preprint, 20 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Naor and Young asked whether the factor \(K_q(E)\) in their lower
+bound for Heisenberg word-ball distortion can be moved inside the
+\(q\)th root. The answer is no, even for real spaces and \(q=2\).
+We group the coordinates of a sup-norm embedding of logarithmic
+dimension into finite blocks with exactly computable \(K_q\).
+The dependence \(K_q^{-1}\) is sharp on this family, with each
+target fixed as the radius grows.
+\end{abstract}
+
+\section{Statement}
+
+Let \(B_n\) be the closed radius-\(n\) ball in the discrete
+three-dimensional Heisenberg group \(\Hlat\), with its left-invariant
+word metric \(\dw\) for the four signed horizontal unit generators of
+\cite[(1.8)--(1.10), pp.~59--60]{NY}. For a Banach space \(E\),
+\(c_E(B_n)\) is the infimum of \(D\ge1\) over maps \(f:B_n\to E\)
+with
+\[
+ \dw(x,y)\le \|f(x)-f(y)\|_E\le D\dw(x,y)
+ \qquad(x,y\in B_n).
+\]
+This is the normalization in \cite[(1.11), p.~60]{NY}, with
+\(c_E(B_n)=+\infty\) if no such map exists. For \(2\le q<\infty\), use
+the constant \(K_q(E)\) of \cite[(A.1), p.~190]{NY}: the infimum of
+positive finite \(K\) satisfying the following, with the empty infimum
+equal to \(+\infty\):
+\begin{equation}\label{eq:midpoint}
+ \|x\|_E^q+K^{-q}\|y\|_E^q
+ \le \frac{\|x+y\|_E^q+\|x-y\|_E^q}{2}
+ \qquad(x,y\in E).
+\end{equation}
+Equation \eqref{eq:midpoint} is the \(q\)th power of the displayed
+inequality in the original definition. If \(E\ne\{0\}\), applying it
+with \(x=0\) and \(y\ne0\) forces every admissible \(K\) to satisfy
+\(K\ge1\). All targets used below are nonzero.
+
+Theorem A.4 gives a lower bound of order \((\log n)^{1/q}/K_q(E)\).
+Question A.5 asks whether one can instead have \cite[p.~195]{NY}
+\[
+ c_E(B_n)\gtrsim \left(\frac{\log n}{K_q(E)}\right)^{1/q}.
+\]
+The implied positive constant is universal
+\cite[p.~57, footnote~1]{NY}. We show that even a positive constant
+depending only on \(q\) cannot work. Logarithms without a base are
+natural.
+
+\begin{theorem}\label{thm:main}
+Set \(P=(512^2)^3\) and
+\(m_n=P(1+\lfloor\log_2(2n)\rfloor)\). For every
+\(2\le q<\infty\) and integer \(d\ge2\), there is a real Banach space
+\(E_{q,d}\), independent of \(n\), with
+\begin{equation}\label{eq:exact-results}
+ K_q(E_{q,d})=(d+1)^{1/q},\qquad
+ c_{E_{q,d}}(B_n)\le
+    4\bigl(2\lceil m_n/d\rceil\bigr)^{1/q}
+ \quad(n\ge2).
+\end{equation}
+In particular \(c_{E_{q,d}}(B_n)\lesssim_q
+(1+\log(n)/d)^{1/q}\).
+Furthermore, for each \(n\ge2\) there is a finite-dimensional
+real \(W_{q,m_n}\) with \(K_q(W_{q,m_n})=(m_n+1)^{1/q}\) and
+\(c_{W_{q,m_n}}(B_n)\le4\cdot2^{1/q}\).
+\end{theorem}
+
+\section{An explicit finite array on the original word ball}
+
+The \(O(\log n)\) sup-norm dimension used here is a special case of
+known dimension bounds for finite doubling metrics
+\cite[Theorem~4.2]{GKL}, \cite[Theorem~7]{EN}. We give a direct
+integer-coordinate construction so the exact metric, the dimensions,
+and the constants can be read off without a coloring theorem.
+
+Write integers in normal coordinates \(g=(a,b,m)\), with the group law
+\[
+ (a,b,m)(a',b',m')=(a+a',b+b',m+m'-ba').
+\]
+The map \((a,b,m)\mapsto(a,b,m+ab/2)\) sends this law to the symmetric
+law of \cite[(1.8)]{NY} and maps the four unit generators to those of
+\(\Hlat\). It therefore preserves the actual word metric. Write
+\(X=(1,0,0)\), \(Y=(0,1,0)\), and \(Z=(0,0,1)\).
+With the commutator convention \([g,h]=ghg^{-1}h^{-1}\), the law gives
+\([X^r,Y^s]=Z^{rs}\).
+
+For a word of length \(\ell\) with endpoint \((a,b,m)\) one has
+\begin{equation}\label{eq:word-coordinate}
+ |a|,|b|\le \ell,\qquad |m|\le\ell^2.
+\end{equation}
+Indeed, right multiplication by \(X^{\pm1}\) changes \(m\) by
+\(\mp b\), and right multiplication by \(Y^{\pm1}\) does not change it.
+After \(j\) letters \(|b|\le j\); summing changes proves the central
+bound. Conversely, if \(h\ge1\) is an integer and
+\(0\le a,b<h,\ 0\le m<h^2\), write \(m=hr+s\) with
+\(0\le r,s<h\). The word
+\[
+ X^aY^b[X^h,Y^r][X^s,Y]
+\]
+represents \((a,b,m)\) and has length at most
+\(a+b+2(h+r)+2(s+1)\le8h\). These two bounds also give
+\(|B_R|\asymp (R+1)^4\) for integer \(R\ge0\), using
+\(h=\lfloor R/8\rfloor\) for the lower bound when \(R\ge8\).
+Left invariance and maximal separated sets then give a bounded doubling
+constant in the ambient group and hence in its balls.
+
+\begin{lemma}\label{lem:coords}
+There is a map \(F_n:B_n\to\ell_\infty^{m_n}\) such that for all
+\(x,y\in B_n\),
+\[
+ \dw(x,y)\le\|F_n(x)-F_n(y)\|_\infty\le4\dw(x,y).
+\]
+\end{lemma}
+
+\begin{proof}
+For \(i=0,\ldots,\lfloor\log_2(2n)\rfloor\) set
+\(u=2^i\) and \(h=2^{\max\{i-7,0\}}\). Take all centers
+\(\delta_h(r,s,t)=(hr,hs,h^2t)\) with \((r,s,t)\in\Z^3\).
+Give each center the color \((r,s,t)\bmod M\), where \(M=512^2\).
+There are \(P=M^3\) nonempty color classes at each scale.
+
+Given \(g=(a,b,m)\), let
+\[
+ r=\lfloor a/h\rfloor,\qquad s=\lfloor b/h\rfloor,\qquad
+ t=\left\lfloor\frac{m+hs(a-hr)}{h^2}\right\rfloor .
+\]
+The relative point \(\delta_h(r,s,t)^{-1}g\) has first two coordinates
+\(a-hr,b-hs\), and third coordinate
+\(m+hs(a-hr)-h^2t\). They belong to \([0,h),[0,h),[0,h^2)\),
+respectively. The box word above proves a center within \(8h\).
+If \(i\ge7\), then \(8h=u/16\); if \(i<7\), then \(h=1\) and the
+chosen center is \(g\) itself.
+
+Distinct centers of the same color are at distance at least \(512h\).
+If their first or second coordinates differ then the corresponding
+horizontal displacement is at least \(hM\), by the residue condition.
+If both horizontal coordinates agree then their relative central
+coordinate is \(h^2\) times a nonzero multiple of \(M\).
+Use \eqref{eq:word-coordinate} in each case. In particular their
+distance is at least \(4u\), since \(u\le128h\).
+
+Let \(C_{i,\gamma}\subset\Hlat\) be the entire set of centers of
+color \(\gamma\) at scale \(i\), and take the coordinate
+\(4\dist_{\dw}(x,C_{i,\gamma})\). Here
+\(\dist_{\dw}(x,C)=\inf_{s\in C}\dw(x,s)\).
+All sets are nonempty and distances are nonnegative integers, so the
+infimum is a minimum. By the triangle inequality each coordinate is
+\(4\)-Lipschitz. For a distinct pair \(x,y\in B_n\), set
+\(\rho=\dw(x,y)\) and choose \(u=2^i\) with \(u\le\rho<2u\).
+Such a scale is included even when \(\rho=2n\).
+Take a center \(s\) within \(u/16\) of \(x\) and use its color.
+Its distance from \(y\) is at least \(15u/16\); a different center
+of this color has distance at least
+\(4u-\rho-u/16>15u/16\) from \(y\). Hence the two unscaled
+distance coordinates differ by at least \(14u/16\), and after
+multiplication by four they differ by at least \(\rho\).
+Counting scales and colors gives the stated dimension.
+\end{proof}
+
+\section{The block norm and the lower-bound obstruction}
+
+For \(d\ge2\), define \(W_{q,d}\) on \(\R^d\) by
+\[
+ \|v\|_{W_{q,d}}^q=\|v\|_\infty^q+\frac{1}{d}\sum_{j=1}^{d}|v_j|^q .
+\]
+This is the graph norm of \(v\mapsto(v,d^{-1/q}v)\) in the
+\(\ell_q\)-sum of \(\ell_\infty^d\) and \(\ell_q^d\); in particular
+it is a Banach norm. The target is the graph, not the whole sum.
+
+\begin{lemma}\label{lem:k}
+For \(E_{q,d}=(\bigoplus_{j=1}^\infty W_{q,d})_{\ell_q}\),
+\[
+ K_q(W_{q,d})=K_q(E_{q,d})=(d+1)^{1/q}.
+\]
+\end{lemma}
+
+\begin{proof}
+The triangle inequality and convexity give
+\[
+ \frac{\|x+y\|_\infty^q+\|x-y\|_\infty^q}{2}\ge \|x\|_\infty^q.
+\]
+For real numbers \(a,b\), convexity of \(t^{q/2}\) and the scalar
+parallelogram identity give
+\[
+ \frac{|a+b|^q+|a-b|^q}{2}
+ \ge (a^2+b^2)^{q/2}\ge |a|^q+|b|^q.
+\]
+The last inequality uses \(q/2\ge1\): if \(s,t\ge0\) and \(s+t>0\),
+then \((s/(s+t))^p+(t/(s+t))^p\le1\) for \(p\ge1\).
+Sum the scalar bound over the coordinates and add the sup-norm
+bound. The resulting midpoint excess over \(\|x\|_{W_{q,d}}^q\)
+is at least \(\|y\|_q^q/d\), which is at least
+\(\|y\|_{W_{q,d}}^q/(d+1)\). This proves \eqref{eq:midpoint}
+with \(K^q=d+1\). Taking \(x=e_1\) and \(y=e_2\), the excess is
+exactly \(1/d\) and \(\|y\|_{W_{q,d}}^q=1+1/d\), so a smaller
+\(K\) cannot work.
+
+For the sum space, apply \eqref{eq:midpoint} in each block and sum
+the nonnegative norm powers. They are summable for the given
+vectors and their sums and differences. This gives the same
+admissible \(K\), and the first block gives the opposite inequality.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Let \(k=\lceil m_n/d\rceil\). Split the coordinates of \(F_n\) from
+Lemma~\ref{lem:coords} into \(k\) blocks, each of length at most \(d\).
+Pad the last block with zeros. Place the blocks in successive
+summands of \(E_{q,d}\) to obtain a linear map \(J\).
+For \(v\in\R^{m_n}\), this packing satisfies
+\[
+ \|v\|_\infty^q \le \|Jv\|_{E_{q,d}}^q \le 2k\|v\|_\infty^q .
+\]
+For the lower bound use the block containing a maximum coordinate;
+for the upper bound each block contributes at most
+\(2\|v\|_\infty^q\). Thus \(JF_n\) is noncontracting and gives
+\eqref{eq:exact-results}. Taking a single block of size \(m_n\)
+instead gives the stated finite-dimensional bound.
+\end{proof}
+
+For the finite-dimensional family, \(m_n\asymp\log n\), so
+\((\log n/K_q(W_{q,m_n}))^{1/q}\) grows as
+\((\log n)^{(q-1)/q^2}\), whereas the actual distortion is bounded.
+The obstruction can also be exhibited without changing the target
+as \(n\) grows. For fixed \(q,d\), because
+\(m_n/\log n\to P/\log 2\), \eqref{eq:exact-results} gives
+\[
+ \limsup_{n\to\infty}
+ \frac{c_{E_{q,d}}(B_n)}{(\log n/K_q(E_{q,d}))^{1/q}}
+ \le 4\left(\frac{2P}{\log 2}\right)^{1/q}
+       \frac{(d+1)^{1/q^2}}{d^{1/q}} .
+\]
+The right side tends to zero as \(d\to\infty\) for each fixed \(q\).
+Thus an arbitrary proposed positive comparison constant fails
+eventually on one fixed target chosen from the family, even if an
+initial cutoff depending on that target is allowed. This does not
+assert a zero ratio in the limit for any single \(d\). When
+\(\log n\ge d\), the upper bound in \eqref{eq:exact-results}
+has order at most \((\log n)^{1/q}/K_q(E_{q,d})\), matching the
+lower bound of \cite[Theorem~A.4]{NY} in its dependence on \(K_q\)
+on this family. The argument concerns Question A.5 as a statement
+about all Banach targets, not the separate Schatten-class question
+\cite[(1.24)]{NY}.
+
+\paragraph{Formal verification.}
+The accompanying Lean 4 development proves the negation of the
+universal lower bound at \(q=2\), using finite-dimensional targets
+and dyadic radii in the exact word metric. It verifies the literal
+infimum comparison on the finite-valued branch. This suffices to
+answer Question A.5 in the negative. The general \(q\) result, the
+optimal block constants, and the fixed-target result in
+Theorem~\ref{thm:main} are mathematical proofs in this note,
+not claims about the scope of the formalization.
+
+\paragraph{Attribution and scope.}
+The separated-class distance-to-set method is used, in greater
+generality, by Michael Elkin and Ofer Neiman,
+\emph{Near Isometric Terminal Embeddings for Doubling Metrics},
+\cite[\S4.2]{EN},
+\href{https://creativecommons.org/licenses/by/3.0/}{CC BY 3.0 Unported}.
+Their proof follows a technique of Ofer Neiman~\cite{Neiman2016}.
+Here the separated sets are given by explicit integer congruences, and
+the word-ball and scale estimates are proved directly. No text or
+figures from the cited articles are reproduced. We claim neither a
+new general metric embedding theorem nor priority for the observation
+about Question A.5. The author used OpenAI AI assistance in developing
+and drafting this argument; this does not imply endorsement by the
+cited authors.
+
+
+\begin{thebibliography}{9}
+\bibitem{NY}
+Assaf Naor and Robert Young.
+\newblock Foliated corona decompositions.
+\newblock \emph{Acta Mathematica} \textbf{229}(1) (2022), 55--200.
+\newblock \href{https://doi.org/10.4310/ACTA.2022.v229.n1.a2}
+  {doi:10.4310/ACTA.2022.v229.n1.a2}.
+
+\bibitem{GKL}
+Anupam Gupta, Robert Krauthgamer, and James R. Lee.
+\newblock Bounded geometries, fractals, and low-distortion embeddings.
+\newblock \emph{Proceedings of the 44th Annual IEEE Symposium on
+Foundations of Computer Science}, 2003, 534--543.
+\newblock \href{https://doi.org/10.1109/SFCS.2003.1238226}
+  {doi:10.1109/SFCS.2003.1238226}.
+
+\bibitem{EN}
+Michael Elkin and Ofer Neiman.
+\newblock Near isometric terminal embeddings for doubling metrics.
+\newblock \emph{34th International Symposium on Computational Geometry},
+LIPIcs \textbf{99} (2018), 36:1--36:15.
+\newblock \href{https://doi.org/10.4230/LIPIcs.SoCG.2018.36}
+  {doi:10.4230/LIPIcs.SoCG.2018.36}.
+
+\bibitem{Neiman2016}
+Ofer Neiman.
+\newblock Low dimensional embeddings of doubling metrics.
+\newblock \emph{Theory of Computing Systems} \textbf{58} (2016),
+  133--152.
+\newblock \href{https://doi.org/10.1007/s00224-014-9567-3}
+  {doi:10.1007/s00224-014-9567-3}.
+
+\end{thebibliography}
+\end{document}

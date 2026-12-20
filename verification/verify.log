@@ -1,0 +1,3 @@
+PASS: exact finite word/coset certificate
+chart products: 162; near boxes: 12005; same-color pairs: 3780
+B_3 points: 53; B_6 points: 593; distinct ordered pairs checked: 2756

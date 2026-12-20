@@ -1,0 +1,17 @@
+ActaA5Coordinates.toPaper_relative	Classical.choice,Quot.sound,propext
+ActaA5Coordinates.round_relative_inNearBox	Classical.choice,Quot.sound,propext
+ActaA5SignedWord.paperPairWords_iff	Classical.choice,Quot.sound,propext
+ActaA5SignedWord.paperClosedBall_eq_image	Classical.choice,Quot.sound,propext
+ActaA5CosetDistance.card_coordIndex	Classical.choice,Quot.sound,propext
+ActaA5CosetDistance.scalarMap_lipschitz	Classical.choice,Quot.sound,propext
+ActaA5CosetDistance.scalarMap_wordBall_separates	Classical.choice,Quot.sound,propext
+ActaA5Q2Target.norm_pack_sq	Classical.choice,Quot.sound,propext
+ActaA5Q2Target.block_goodK2	Classical.choice,Quot.sound,propext
+ActaA5Q2Target.pack_le_six	Classical.choice,Quot.sound,propext
+ActaA5DyadicDisproof.dyadicMap_distortion	Classical.choice,Quot.sound,propext
+ActaA5DyadicDisproof.choose_obstructing_scale	Classical.choice,Quot.sound,propext
+ActaA5DyadicDisproof.paperWordDist_threshold	Classical.choice,Quot.sound,propext
+ActaA5DyadicDisproof.not_paperUniversalLower	Classical.choice,Quot.sound,propext
+ActaA5LiteralInfimum.kFactors_mem_iff_sq	Classical.choice,Quot.sound,propext
+ActaA5LiteralInfimum.not_paperInfUniversalLower	Classical.choice,Quot.sound,propext
+ActaA5LiteralInfimum.not_paperBanachInfUniversalLower	Classical.choice,Quot.sound,propext

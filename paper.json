@@ -1,0 +1,27 @@
+{
+  "title": "Distortion of Heisenberg word balls: A negative answer to Naor–Young Question A.5",
+  "authors": [
+    {
+      "given-names": "Yuanhongde",
+      "family-names": "Wang",
+      "orcid": "https://orcid.org/0009-0002-0915-1481"
+    }
+  ],
+  "date": "2026-12-20",
+  "status": "preprint",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "pdf": "paper/main.pdf",
+  "tex": "paper/main.tex",
+  "abstract": "We give an explicit negative answer to Naor and Young’s Question A.5 on the uniform-convexity dependence of Heisenberg word-ball distortion. The manuscript treats every finite real q ≥ 2, computes the block constants, and gives a fixed-target refinement. The Lean proof covers the q = 2 counterexample, which suffices to refute the proposed universal bound.",
+  "verification": "Lean 4.33.1 and pinned Mathlib: six source modules, the literal q = 2 finite-infimum endpoint on the original four-generator word metric, and 17 checks using only standard axioms. The general-q estimates, exact block constants and fixed-target refinement are proved in the manuscript rather than formalized. An independent exact Python regression passed.",
+  "aiDisclosure": "OpenAI AI tools assisted in mathematical exploration, manuscript preparation, formalization, and verification. Independent preprint, not peer reviewed; no endorsement by the cited authors is implied.",
+  "sourceVenue": "Acta Mathematica",
+  "sourceUrl": "https://intlpress.com/site/pub/files/_fulltext/journals/acta/2022/0229/0001/ACTA-2022-0229-0001-a002.pdf#page=141",
+  "problemSources": [
+    {
+      "label": "Acta Mathematica 229 (2022) · Naor–Young, Appendix A, Question A.5, p. 195",
+      "url": "https://intlpress.com/site/pub/files/_fulltext/journals/acta/2022/0229/0001/ACTA-2022-0229-0001-a002.pdf#page=141"
+    }
+  ]
+}
