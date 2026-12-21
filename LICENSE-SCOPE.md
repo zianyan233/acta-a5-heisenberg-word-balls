@@ -1,6 +1,6 @@
 # License scope
 
-The original Lean files, Python regression, verification shell scripts, and software documentation in this repository are covered by the [MIT License](LICENSE).
+The original Lean files, Python regression, verification shell scripts, and software documentation in this repository are covered by the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE), SPDX identifier `LicenseRef-MITNC-1.0`, on the current branch. This change does not alter prior grants. The [v1.0.0 release](https://github.com/zianyan233/acta-a5-heisenberg-word-balls/tree/v1.0.0) and its [archived DOI](https://doi.org/10.5281/zenodo.25445277) retain the license files shipped with that release.
 
 The manuscript source and compiled manuscript PDF under `paper/` are separately licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Neither license changes the terms of third-party dependencies, papers, or trademarks. In particular, Mathlib is an external dependency under its own license; the source article and cited papers remain separately licensed.
 

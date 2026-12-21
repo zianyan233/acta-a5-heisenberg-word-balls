@@ -7,7 +7,7 @@ authors:
     given-names: "Yuanhongde"
     orcid: "https://orcid.org/0009-0002-0915-1481"
 version: "1.0.0"
-license: MIT
+license-url: "https://github.com/zianyan233/acta-a5-heisenberg-word-balls/blob/d6d945876a28734a4f0f79a625d0c171db4de8dc/LICENSE"
 keywords:
   - Heisenberg group
   - metric embedding
